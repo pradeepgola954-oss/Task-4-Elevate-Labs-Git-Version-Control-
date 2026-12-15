@@ -4,91 +4,239 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pradeep Kumar | DevOps Engineer</title>
+    <meta name="description" content="Pradeep Kumar - AWS Cloud and DevOps Engineer Portfolio">
+    <title>Pradeep Kumar | AWS Cloud & DevOps Engineer</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
+    <!-- Navbar -->
     <header>
         <nav class="navbar">
-            <h2>Pradeep<span>.</span></h2>
+            <h2 class="logo">Pradeep<span>.</span></h2>
+
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
+
             <p class="tag">WELCOME TO MY PORTFOLIO</p>
-            <h1>Hi, I'm <span>Pradeep Kumar</span></h1>
+
+            <h1>Hello, I'm <span>Pradeep Kumar</span></h1>
+
             <h2>AWS Cloud & DevOps Engineer</h2>
-            <p>
-                Passionate about Cloud Computing, DevOps,
-                Infrastructure Automation and CI/CD.
-                Building reliable and scalable cloud solutions.
+
+            <p class="hero-description">
+                Building reliable, scalable and secure cloud infrastructure.
+                Passionate about AWS, Linux, Docker, Jenkins and
+                CI/CD automation.
             </p>
-            <a href="#projects" class="btn">Explore My Projects</a>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/pradeepgola954-oss" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/pradeepkumar123ab/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
         </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>
-            I am a BCA student interested in AWS Cloud and DevOps.
-            I enjoy working with Linux, Docker, Git, Jenkins
-            and cloud infrastructure. I am continuously learning
-            and building practical projects.
-        </p>
+        <p class="section-tag">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+
+        <div class="about-card">
+            <p>
+                I am a Bachelor of Computer Applications (BCA) student
+                at Glocal University, passionate about AWS Cloud Computing
+                and DevOps engineering.
+            </p>
+
+            <p>
+                I have hands-on experience building cloud infrastructure,
+                deploying web applications, creating CI/CD pipelines and
+                working with Linux and Docker.
+            </p>
+
+            <p>
+                I enjoy solving technical problems and continuously
+                improving my skills through practical projects,
+                certifications and hands-on learning.
+            </p>
+        </div>
     </section>
 
+    <!-- Skills Section -->
     <section id="skills" class="section">
-        <h2>Technical Skills</h2>
+        <p class="section-tag">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+
         <div class="skills-grid">
-            <div>AWS Cloud</div>
-            <div>Linux</div>
-            <div>Docker</div>
-            <div>Git & GitHub</div>
-            <div>Jenkins CI/CD</div>
-            <div>Networking</div>
-            <div>EC2 & S3</div>
-            <div>VPC & IAM</div>
+            <div class="skill-card">☁️ AWS Cloud</div>
+            <div class="skill-card">🖥️ Linux</div>
+            <div class="skill-card">🐳 Docker</div>
+            <div class="skill-card">🔧 Git & GitHub</div>
+            <div class="skill-card">⚙️ Jenkins CI/CD</div>
+            <div class="skill-card">🌐 Networking</div>
+            <div class="skill-card">📦 Amazon EC2 & S3</div>
+            <div class="skill-card">🔐 IAM & VPC</div>
+            <div class="skill-card">🗄️ RDS & EFS</div>
+            <div class="skill-card">🚀 AWS Lambda</div>
+            <div class="skill-card">📊 CloudWatch</div>
+            <div class="skill-card">🏗️ Terraform</div>
         </div>
     </section>
 
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+        <p class="section-tag">MY ACHIEVEMENTS</p>
+        <h2>Professional <span>Certifications</span></h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-card">
+                <h3>AWS Solutions Architect – Associate</h3>
+                <p>Amazon Web Services</p>
+                <span>Cloud Architecture & Infrastructure</span>
+            </div>
+
+            <div class="cert-card">
+                <h3>AWS Certified Cloud Practitioner</h3>
+                <p>Amazon Web Services</p>
+                <span>Cloud Fundamentals</span>
+            </div>
+
+            <div class="cert-card">
+                <h3>OCI Foundations Associate</h3>
+                <p>Oracle Cloud Infrastructure</p>
+                <span>Cloud Computing Fundamentals</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
     <section id="projects" class="section">
-        <h2>My Projects</h2>
-        <div class="project-card">
-            <h3>Resilient and Scalable Web Application</h3>
-            <p>AWS infrastructure project using VPC, EC2, ALB,
-               Auto Scaling and EFS.</p>
-        </div>
-        <div class="project-card">
-            <h3>Jenkins CI/CD Pipeline</h3>
-            <p>Automated application build and Docker deployment
-               using Jenkins.</p>
-        </div>
-        <div class="project-card">
-            <h3>Serverless Registration System</h3>
-            <p>AWS Lambda, API Gateway, S3, RDS and SNS based
-               application.</p>
+        <p class="section-tag">MY RECENT WORK</p>
+        <h2>Featured <span>Projects</span></h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-icon">☁️</div>
+                <h3>Resilient & Scalable Web Application</h3>
+                <p>
+                    Designed and deployed AWS infrastructure using
+                    VPC, EC2, Application Load Balancer, Auto Scaling
+                    and EFS across multiple Availability Zones.
+                </p>
+                <div class="tech-stack">
+                    AWS · EC2 · VPC · ALB · EFS
+                </div>
+                <a href="https://github.com/pradeepgola954-oss" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">⚙️</div>
+                <h3>Jenkins CI/CD Pipeline</h3>
+                <p>
+                    Automated Node.js application build and deployment
+                    using Jenkins, Docker and GitHub integration.
+                </p>
+                <div class="tech-stack">
+                    Jenkins · Docker · GitHub · CI/CD
+                </div>
+                <a href="https://github.com/pradeepgola954-oss/Elevate-Labs-Task-2-Jenkins-CICD" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🚀</div>
+                <h3>Serverless Registration System</h3>
+                <p>
+                    Developed a serverless registration application
+                    integrating Lambda, API Gateway, S3, RDS,
+                    SNS and Secrets Manager.
+                </p>
+                <div class="tech-stack">
+                    Lambda · API Gateway · S3 · RDS · SNS
+                </div>
+                <a href="https://github.com/pradeepgola954-oss/Python-Serverless-User-Registration-System" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🐳</div>
+                <h3>Docker & Terraform Infrastructure</h3>
+                <p>
+                    Practiced containerization and Infrastructure
+                    as Code concepts through hands-on DevOps tasks.
+                </p>
+                <div class="tech-stack">
+                    Docker · Terraform · AWS · Git
+                </div>
+                <a href="https://github.com/pradeepgola954-oss" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+            </div>
+
         </div>
     </section>
 
-    <section id="contact" class="section">
-        <h2>Contact Me</h2>
-        <p>Email: pradeepgola954@gmail.com</p>
-        <p>GitHub: github.com/pradeepgola954-oss</p>
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <p class="section-tag">LET'S CONNECT</p>
+        <h2>Get In <span>Touch</span></h2>
+
+        <p>
+            Interested in AWS Cloud, DevOps and Cloud Support
+            opportunities. Feel free to connect with me.
+        </p>
+
+        <div class="contact-card">
+            <p>📧 Email</p>
+            <a href="mailto:pradeepgola949@gmail.com">
+                pradeepgola949@gmail.com
+            </a>
+
+            <p>💻 GitHub</p>
+            <a href="https://github.com/pradeepgola954-oss" target="_blank" rel="noopener noreferrer">
+                github.com/pradeepgola954-oss
+            </a>
+
+            <p>🔗 LinkedIn</p>
+            <a href="https://www.linkedin.com/in/pradeepkumar123ab/" target="_blank" rel="noopener noreferrer">
+                Connect on LinkedIn
+            </a>
+
+            <p>📍 Location</p>
+            <span>Noida / Delhi NCR, India</span>
+        </div>
+
+        <a href="mailto:pradeepgola949@gmail.com" class="btn">Send Me an Email</a>
     </section>
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Pradeep Kumar | DevOps Portfolio</p>
+        <p>© 2026 Pradeep Kumar. All Rights Reserved.</p>
+        <p>Designed & Built with HTML, CSS and JavaScript.</p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
