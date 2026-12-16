@@ -1,10 +1,20 @@
 
-console.log("DevOps Portfolio Website Loaded Successfully!");
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-const navLinks = document.querySelectorAll(".navbar a");
+// Mobile navigation
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+});
 
-navLinks.forEach(link => {
+// Close menu after clicking a navigation link
+document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
-        console.log("Navigating to: " + link.textContent);
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
     });
 });
+
+// Automatically update copyright year
+document.getElementById("year").textContent = new Date().getFullYear();
